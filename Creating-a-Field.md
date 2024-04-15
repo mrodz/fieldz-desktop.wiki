@@ -1,7 +1,3 @@
-# Prerequisite
-You are **heavily** suggested to [Create a Field Type](https://github.com/mrodz/fieldz-desktop/wiki/Creating-a-Field-Type) before creating a field.
-That way, you won't have to tab back to the region screen.
-
 # Step-by-step guide to create a field
 
 ## Start on the landing window (the `Regions` tab) and click on the region into which you'd like to insert a field.
