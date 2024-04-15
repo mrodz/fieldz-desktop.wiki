@@ -11,7 +11,7 @@ On Windows and OSX, the binaries have not been signed by a developer key. If you
 There is a bundled auto-updater included in Fieldz. It will prompt you to upgrade whenever a new release or patch is released. It is strongly recommended to update as soon as possible because bugs may surface and it is best to have the latest, most secure version.
 
 # Usage
-Visit the following pages in order for a walkthrough:
+Visit the following pages for a brief walkthrough:
 1. [Creating a Region](https://github.com/mrodz/fieldz-desktop/wiki/Creating-a-Region)
 2. [Creating a Team Group](https://github.com/mrodz/fieldz-desktop/wiki/Creating-a-Team-Group)
 3. [Creating a Team](https://github.com/mrodz/fieldz-desktop/wiki/Creating-a-Team)
