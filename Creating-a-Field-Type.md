@@ -157,6 +157,8 @@ This step is required to create a reservation.
 ### What does each property mean?
 #### Title
 This is a title that can be used to generalize the teams that can use a field.
+#### Color
+You may change the color of this field type by clicking on the colored circle. This will help you distinguish the different types of reservations you've made.
 #### Description
 This is optional, you can add notes here however you wish.
 #### Default matches per field space
