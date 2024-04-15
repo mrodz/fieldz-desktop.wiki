@@ -18,6 +18,8 @@ That way, you won't have to tab back to the region screen.
 ![image](https://github.com/mrodz/fieldz-desktop/assets/79176075/3068c101-ce87-4e73-a639-5ce39c2806f0)
 
 ## Example Input
+Every team has a name, along with the `Team Groupings` that you've created earlier that best describe the team.
+
 Let's suppose we would like to enter a Girls U14 team, called Black Strikers. We would enter the following information:  
 
 ![image](https://github.com/mrodz/fieldz-desktop/assets/79176075/4f47f717-2d5a-4814-a2b8-2a1414725200)
