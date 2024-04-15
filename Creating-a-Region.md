@@ -14,3 +14,11 @@ The only requirement is that it be less than 64 characters. You can use special 
 ## Hit `Confirm` to create the region
 
 ![image](https://github.com/mrodz/fieldz-desktop/assets/79176075/b46c44d4-60ad-4493-846d-50bbddb61578)
+
+# Why do you need regions?
+Regions are essential to the structure of the scheduling inputs. Every:
+- Team
+- Field
+- Time Slot
+  
+... must be associated with a region.
