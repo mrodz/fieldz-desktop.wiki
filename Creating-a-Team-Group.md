@@ -1,9 +1,19 @@
 # Step-by-step guide to create a team group
 This step is required to create a team.
 
-## In the app's main menu, visit the `Groups` Tab.  
-![image](https://github.com/mrodz/fieldz-desktop/assets/79176075/b1945470-fc49-4846-9b63-006fef5eaf28)
-![image](https://github.com/mrodz/fieldz-desktop/assets/79176075/34c8e5aa-1834-4642-b445-87b4715cd5fb)
+## In the app's main menu, visit the `Groups` Tab.
+<details>
+<summary>Where do I click?</summary>
+<pre>
+<img src="https://github.com/mrodz/fieldz-desktop/assets/79176075/b1945470-fc49-4846-9b63-006fef5eaf28" />
+<br/>
+<img src="https://github.com/mrodz/fieldz-desktop/assets/79176075/34c8e5aa-1834-4642-b445-87b4715cd5fb" />
+</pre>
+</details>  
+
+
+## How to create a group
+Click on the text box at the bottom of the brief explanation, and start typing the name of your group. Names must be unique and case-independent.
 
 ## What name should I give my group?
 Make the name of groups as generic as possible. Imagine the following situation:
