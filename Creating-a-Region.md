@@ -1,4 +1,4 @@
-# Creating a Region
+# Step-by-step guide to create a region
 
 Upon opening the app, you will be greeted with this page:
 
