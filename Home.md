@@ -18,3 +18,4 @@ Visit the following pages for a brief walkthrough:
 4. [Creating a Field Type](https://github.com/mrodz/fieldz-desktop/wiki/Creating-a-Field-Type)
 5. [Creating a Field](https://github.com/mrodz/fieldz-desktop/wiki/Creating-a-Field)
 6. [Creating a Time Slot](https://github.com/mrodz/fieldz-desktop/wiki/Creating-a-Time-Slot)
+7. _Todo: Schedule Summary_
