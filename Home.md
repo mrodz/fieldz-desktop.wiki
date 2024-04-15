@@ -17,3 +17,4 @@ Visit the following pages in order for a walkthrough:
 3. [Creating a Team](https://github.com/mrodz/fieldz-desktop/wiki/Creating-a-Team)
 4. [Creating a Field Type](https://github.com/mrodz/fieldz-desktop/wiki/Creating-a-Field-Type)
 5. [Creating a Field](https://github.com/mrodz/fieldz-desktop/wiki/Creating-a-Field)
+6. [Creating a Time Slot](https://github.com/mrodz/fieldz-desktop/wiki/Creating-a-Time-Slot)
